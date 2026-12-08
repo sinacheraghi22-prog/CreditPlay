@@ -81,12 +81,12 @@ function drawBarChart(canvasId, labels, values, colors) {
     }
     context.fill();
 
-    context.fillStyle = '#e7eef8';
+    context.fillStyle = '#31465a';
     context.font = '11px Vazirmatn, sans-serif';
     context.textAlign = 'center';
     context.fillText(formatNumber(value), x + barWidth / 2, Math.max(12, y - 7));
 
-    context.fillStyle = '#91a3ba';
+    context.fillStyle = '#718091';
     context.fillText(labels[index], x + barWidth / 2, height - 7);
   });
 }
@@ -125,14 +125,14 @@ function updateDashboard() {
     'assetsChart',
     ['تسهیلات', 'ذخایر', 'اوراق'],
     [state.loans, state.reserves, state.securities],
-    ['#61c7d9', '#e5bd70', '#789dff']
+    ['#397fa0', '#b28b48', '#7296b5']
   );
 
   drawBarChart(
     'portfolioChart',
     ['صنعت', 'خدمات', 'بازرگانی', 'کشاورزی'],
     [296, 218, 172, 94],
-    ['#61c7d9', '#789dff', '#e5bd70', '#57c69a']
+    ['#397fa0', '#7296b5', '#b28b48', '#4b927c']
   );
 }
 
@@ -221,7 +221,7 @@ function assessCreditRequest() {
   heading.textContent = approvedForDemo
     ? 'ارزیابی اولیه: قابل بررسی برای تأیید'
     : 'ارزیابی اولیه: نیازمند بررسی بیشتر';
-  heading.style.color = approvedForDemo ? '#57c69a' : '#e5bd70';
+  heading.style.color = approvedForDemo ? '#28765c' : '#8b6b2e';
 
   const scoreText = document.createElement('p');
   scoreText.textContent = `امتیاز ریسک نمایشی: ${formatNumber(score)} از ۱۰۰`;
